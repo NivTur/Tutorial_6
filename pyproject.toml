@@ -1,0 +1,17 @@
+[project]
+name = "tutorial-6"
+version = "0.1.0"
+description = "Tutorial 6: your agent meets a ground (the café van round)"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    # PyVRP has no package for Intel Macs: skip it there; deliveries.py then uses tests/oracle.py.
+    "pyvrp==0.14.1; sys_platform != 'darwin' or platform_machine != 'x86_64'",
+    "pytest>=8",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
