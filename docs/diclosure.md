@@ -1,0 +1,1 @@
+W06: shop-helper planned the van round on its own with deliveries.py (two runs); I checked one clock time by hand, scored both runs with score.py, and changed one line of its harness between them.

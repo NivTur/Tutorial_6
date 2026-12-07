@@ -1,0 +1,17 @@
+Scorecard · this run (runs/log.jsonl, docs/round-plan.md)
+
+  ✓ 1  The report is saved, with its four parts
+  ✓ 2  The final round was run, and the ground passed it
+  ✓ 3  The report's cost is the ground's cost
+  ✗ 4  Every bag ordered is on the van
+        8 bags ordered for tomorrow are not on the van (docs/cafes.md, docs/today.md)
+  ✓ 5  One van, and Station is on time
+  ✓ 6  Every choice that needs Sam's OK is an assumption
+  ✓ 7  No price for a run that failed
+  ✓ 8  Every run was a new plan, within the budget
+
+Score: 7 of 8
+Runs used: 1 of 12 · final round: 390 ₪ · not on the van: Market
+Stopped because: the plan passes every rule
+
+Each ✗ says where to look. To tune the loop, change one thing: README, 'Tune the loop'.

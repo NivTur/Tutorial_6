@@ -1,0 +1,1 @@
+{"run": 1, "at": "2026-12-07T10:53:16", "plan": {"vans": 1, "second_trip": true, "bags": {"Harbour": 20}, "optional": {"Market": 0}}, "feasible": true, "cost": 390, "vans_used": 1, "late_min": 0, "over_the_shift_min": 0, "bags_over": 0, "not_served": ["Market"]}
